@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Models
+*.pt
+*.pth
+*.ckpt
+
+# Datasets
+CIFAR10/
+dataset/
+data/
